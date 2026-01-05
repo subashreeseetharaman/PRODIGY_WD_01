@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task-01 | ProDigy Infotech</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        padding: 15px 30px;
+        background: transparent;
+        transition: 0.3s;
+        z-index: 1000;
+    }
+
+    nav.scrolled {
+        background: #0d47a1;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 20px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #000;
+        font-size: 18px;
+        padding: 8px 12px;
+        transition: 0.3s;
+    }
+
+    nav.scrolled ul li a {
+        color: #fff;
+    }
+
+    nav ul li a:hover {
+        background: #ff9800;
+        color: #000;
+        border-radius: 5px;
+    }
+
+    /* SECTIONS */
+    section {
+        height: 100vh;
+        padding-top: 120px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        font-size: 36px;
+    }
+
+    h2 {
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+    p {
+        width: 70%;
+        margin: auto;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    /* SHAPES */
+    .shapes {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .square {
+        width: 150px;
+        height: 150px;
+        background: linear-gradient(135deg, #2196f3, #0d47a1);
+    }
+
+    .circle {
+        width: 150px;
+        height: 150px;
+        background: radial-gradient(circle, #64b5f6, #0d47a1);
+        border-radius: 50%;
+    }
+
+    #home { background: #f5f5f5; }
+    #about { background: #e3f2fd; }
+    #task { background: #bbdefb; }
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#task">Task-01</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h1>ProDigy Infotech</h1>
+    <h2>Responsive Landing Page</h2>
+    <p>
+        This is Task-01 of ProDigy Infotech internship.  
+        The page includes a fixed interactive navigation menu
+        that changes style on scroll and hover.
+    </p>
+
+    <div class="shapes">
+        <div class="square"></div>
+        <div class="circle"></div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>Comillas Negras</h1>
+    <h2>Task-01</h2>
+    <p>
+        The navigation bar remains fixed and visible on all sections.
+        Hover over the menu items to see the style change.
+        Scroll the page to observe the color transition.
+    </p>
+
+    <div class="shapes">
+        <div class="square"></div>
+        <div class="circle"></div>
+    </div>
+</section>
+
+<!-- TASK -->
+<section id="task">
+    <h1>01</h1>
+    <h2>Interactive Navigation Menu</h2>
+    <p>
+        HTML is used to structure the menu, CSS styles the page,
+        and JavaScript adds scroll-based interactivity.
+        This design is fully responsive and easy to understand.
+    </p>
+
+    <div class="shapes">
+        <div class="square"></div>
+        <div class="circle"></div>
+    </div>
+</section>
+
+<!-- JAVASCRIPT -->
+<script>
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 60) {
+            navbar.classList.add("scrolled");
+        } else {
+            navbar.classList.remove("scrolled");
+        }
+    });
+</script>
+
+</body>
+</html>
